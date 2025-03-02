@@ -1,2 +1,3 @@
 Improve error handling in API
 Add unit tests for Task model
+Fix bug in task update
