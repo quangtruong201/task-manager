@@ -4,3 +4,4 @@ Fix bug in task update
 Setup database migrations for tasks
 Optimize database queries
 Implement task update feature
+Add delete task functionality
