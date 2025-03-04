@@ -6,3 +6,4 @@ Optimize database queries
 Implement task update feature
 Add delete task functionality
 Add completed flag to tasks
+Fix bug in task update
