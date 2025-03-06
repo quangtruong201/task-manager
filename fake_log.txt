@@ -10,3 +10,4 @@ Fix bug in task update
 Add delete task functionality
 Improve task API response format
 Improve task API response format
+Add unit tests for Task model
