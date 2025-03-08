@@ -14,3 +14,4 @@ Add unit tests for Task model
 Setup database migrations for tasks
 Update README with API docs
 Implement task update feature
+Improve error handling in API
