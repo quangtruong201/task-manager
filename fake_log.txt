@@ -19,3 +19,4 @@ Add delete task functionality
 Implement task update feature
 Implement task update feature
 Setup database migrations for tasks
+Add Task model
