@@ -23,3 +23,4 @@ Add Task model
 Add delete task functionality
 Refactor TaskController
 Add task validation
+Improve error handling in API
