@@ -35,3 +35,4 @@ Refactor TaskController
 Refactor TaskController
 Add delete task functionality
 Fix bug in task update
+Optimize database queries
