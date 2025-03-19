@@ -34,3 +34,4 @@ Setup database migrations for tasks
 Refactor TaskController
 Refactor TaskController
 Add delete task functionality
+Fix bug in task update
