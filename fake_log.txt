@@ -37,3 +37,4 @@ Add delete task functionality
 Fix bug in task update
 Optimize database queries
 Add Task model
+Add unit tests for Task model
