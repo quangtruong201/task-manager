@@ -42,3 +42,4 @@ Update README with API docs
 Add completed flag to tasks
 Add Task model
 Implement task update feature
+Refactor TaskController
