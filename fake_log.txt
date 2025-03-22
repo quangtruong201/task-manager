@@ -43,3 +43,4 @@ Add completed flag to tasks
 Add Task model
 Implement task update feature
 Refactor TaskController
+Add Task model
