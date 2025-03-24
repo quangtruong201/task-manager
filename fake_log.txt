@@ -47,3 +47,4 @@ Add Task model
 Add completed flag to tasks
 Optimize database queries
 Refactor TaskController
+Optimize database queries
