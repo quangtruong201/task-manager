@@ -48,3 +48,4 @@ Add completed flag to tasks
 Optimize database queries
 Refactor TaskController
 Optimize database queries
+Implement task update feature
