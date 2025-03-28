@@ -54,3 +54,4 @@ Improve task API response format
 Add unit tests for Task model
 Add delete task functionality
 Add task validation
+Fix bug in task update
