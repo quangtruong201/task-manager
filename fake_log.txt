@@ -55,3 +55,4 @@ Add unit tests for Task model
 Add delete task functionality
 Add task validation
 Fix bug in task update
+Add delete task functionality
