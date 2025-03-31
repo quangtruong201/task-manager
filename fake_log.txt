@@ -62,3 +62,4 @@ Add task validation
 Setup database migrations for tasks
 Implement task update feature
 Optimize database queries
+Add completed flag to tasks
